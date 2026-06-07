@@ -1,0 +1,23 @@
+{
+  "name": "slides-test",
+  "version": "1.0.0",
+  "description": "将层级文本转换为 .xmind 思维导图文件",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "xmind",
+    "mindmap",
+    "思维导图"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "xmind": "^2.2.33"
+  },
+  "bin": {
+    "txt2xmind": "./txt2xmind.js"
+  }
+}
